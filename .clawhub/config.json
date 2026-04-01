@@ -1,0 +1,12 @@
+{
+  "name": "scl-90",
+  "version": "1.0.0",
+  "description": "SCL-90症状自评量表 - 专业心理测评工具（含中国常模）",
+  "author": "silifelab",
+  "homepage": "https://github.com/zhuqingsonga/scl-90-assessment",
+  "repository": "https://github.com/zhuqingsonga/scl-90-assessment",
+  "license": "MIT",
+  "keywords": ["心理健康", "心理测评", "SCL-90", "心理咨询", "health", "psychology", "mental-health"],
+  "categories": ["health", "psychology"],
+  "required_permissions": []
+}
