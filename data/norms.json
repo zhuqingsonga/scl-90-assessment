@@ -1,0 +1,79 @@
+{
+  "norms": {
+    "national": {
+      "name": "全国常模",
+      "source": "中国心理卫生杂志",
+      "sample_size": 1388,
+      "factors": {
+        "somatization": { "mean": 1.37, "sd": 0.48 },
+        "obsessive_compulsive": { "mean": 1.62, "sd": 0.58 },
+        "interpersonal_sensitivity": { "mean": 1.65, "sd": 0.61 },
+        "depression": { "mean": 1.50, "sd": 0.59 },
+        "anxiety": { "mean": 1.39, "sd": 0.43 },
+        "hostility": { "mean": 1.48, "sd": 0.56 },
+        "phobic_anxiety": { "mean": 1.23, "sd": 0.41 },
+        "paranoid_ideation": { "mean": 1.43, "sd": 0.57 },
+        "psychoticism": { "mean": 1.29, "sd": 0.42 },
+        "additional": { "mean": 1.35, "sd": 0.50 }
+      },
+      "total": {
+        "mean": 129.96,
+        "sd": 38.76,
+        "cutoff": 160
+      },
+      "positive_items": {
+        "mean": 24.92,
+        "sd": 18.41,
+        "cutoff": 43
+      }
+    },
+    "youth": {
+      "name": "青年常模 (18-29岁)",
+      "sample_size": 781,
+      "factors": {
+        "somatization": { "mean": 1.34, "sd": 0.45 },
+        "obsessive_compulsive": { "mean": 1.65, "sd": 0.61 },
+        "interpersonal_sensitivity": { "mean": 1.69, "sd": 0.63 },
+        "depression": { "mean": 1.52, "sd": 0.60 },
+        "anxiety": { "mean": 1.40, "sd": 0.44 },
+        "hostility": { "mean": 1.50, "sd": 0.58 },
+        "phobic_anxiety": { "mean": 1.22, "sd": 0.40 },
+        "paranoid_ideation": { "mean": 1.45, "sd": 0.59 },
+        "psychoticism": { "mean": 1.30, "sd": 0.43 },
+        "additional": { "mean": 1.36, "sd": 0.51 }
+      }
+    },
+    "middle_age": {
+      "name": "中年常模 (30-49岁)",
+      "sample_size": 452,
+      "factors": {
+        "somatization": { "mean": 1.42, "sd": 0.52 },
+        "obsessive_compulsive": { "mean": 1.58, "sd": 0.55 },
+        "interpersonal_sensitivity": { "mean": 1.60, "sd": 0.58 },
+        "depression": { "mean": 1.48, "sd": 0.57 },
+        "anxiety": { "mean": 1.38, "sd": 0.42 },
+        "hostility": { "mean": 1.45, "sd": 0.54 },
+        "phobic_anxiety": { "mean": 1.25, "sd": 0.43 },
+        "paranoid_ideation": { "mean": 1.40, "sd": 0.55 },
+        "psychoticism": { "mean": 1.27, "sd": 0.40 },
+        "additional": { "mean": 1.33, "sd": 0.48 }
+      }
+    },
+    "senior": {
+      "name": "老年常模 (50岁以上)",
+      "sample_size": 155,
+      "factors": {
+        "somatization": { "mean": 1.50, "sd": 0.58 },
+        "obsessive_compulsive": { "mean": 1.55, "sd": 0.52 },
+        "interpersonal_sensitivity": { "mean": 1.58, "sd": 0.55 },
+        "depression": { "mean": 1.45, "sd": 0.54 },
+        "anxiety": { "mean": 1.36, "sd": 0.40 },
+        "hostility": { "mean": 1.42, "sd": 0.52 },
+        "phobic_anxiety": { "mean": 1.28, "sd": 0.45 },
+        "paranoid_ideation": { "mean": 1.38, "sd": 0.52 },
+        "psychoticism": { "mean": 1.25, "sd": 0.38 },
+        "additional": { "mean": 1.30, "sd": 0.45 }
+      }
+    }
+  }
+}
